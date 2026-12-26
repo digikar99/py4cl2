@@ -6,7 +6,7 @@ Detailed documentation is available on [github-pages](https://digikar99.github.i
 
 ## For MacOS Users
 
-If you have bash 3.2 please upgrade it to a [more recent version](https://www.shell-tips.com/mac/upgrade-bash/#gsc.tab=0).
+The bash 3.2 that comes with MacOS works.
 
 # Releases
 

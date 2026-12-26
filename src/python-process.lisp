@@ -97,7 +97,8 @@ By default this is is set to (CONFIG-VAR 'PYCMD)
                     #+unix
                     (uiop:launch-program
                      (concatenate 'string
-                                  "bash -c \""
+                                  ;; +B: bash 3.2 (macOS) expands braces in the here-document.
+                                  "bash +B -c \""
                                   (bash-escape-string command)
                                   " -u "
                                   ;; Unbuffered is important if flush=True
